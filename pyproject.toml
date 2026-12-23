@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-context-budget"
+version = "0.1.0"
+description = "Scan a project and estimate how many tokens it would cost to feed to an AI coding agent - and which files waste that budget. Offline, zero dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["ai-agent", "context-window", "tokens", "cli", "claude-code", "cursor", "codex"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+    "Topic :: Software Development :: Tools",
+]
+
+[project.scripts]
+agent-context-budget = "agent_context_budget.cli:main"
+acb = "agent_context_budget.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/rahulrawat0/agent-context-budget"
+
+[tool.setuptools.packages.find]
+where = ["src"]
